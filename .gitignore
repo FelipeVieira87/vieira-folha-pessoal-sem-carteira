@@ -1,0 +1,18 @@
+# Dados pessoais (CPF, salários, recibos): nunca enviar a este repositório público
+dados/
+saida/
+exemplos/
+modelos/
+plataforma/db_export/
+plataforma/*.json
+*.pdf
+*.docx
+*.xlsx
+*.csv
+*.zip
+# Segredos e dependências
+.env*
+*.pem
+*.key
+node_modules/
+__pycache__/
